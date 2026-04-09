@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>产品展示 | 万仕佳</title>
+  <meta name="description" content="万仕佳潮流男装产品展示，T恤、衬衫、裤子、外套批发">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo">万仕佳</a>
+      <ul class="nav-links">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="about.html">关于我们</a></li>
+        <li><a href="products.html">产品展示</a></li>
+        <li><a href="contact.html">联系我们</a></li>
+      </ul>
+      <div class="nav-toggle" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="index.html" onclick="toggleMenu()">首页</a></li>
+      <li><a href="about.html" onclick="toggleMenu()">关于我们</a></li>
+      <li><a href="products.html" onclick="toggleMenu()">产品展示</a></li>
+      <li><a href="contact.html" onclick="toggleMenu()">联系我们</a></li>
+    </ul>
+  </div>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <h1 class="page-title reveal">产品展示</h1>
+      <p class="page-subtitle reveal">潮流时尚 · 品质保证 · 批发价优</p>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section class="section">
+    <div class="container">
+      <!-- Filter -->
+      <div class="products-filter reveal">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="top">上装</button>
+        <button class="filter-btn" data-filter="bottom">下装</button>
+        <button class="filter-btn" data-filter="outer">外套</button>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="products-grid">
+        <div class="product-card reveal" data-category="top" onclick="openModal(1)">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=300&fit=crop" alt="潮流T恤" onerror="this.style.display='none';this.parentElement.innerHTML='<span>T恤</span>'">
+          </div>
+          <div class="product-info">
+            <div class="product-name">潮流T恤 - 纯棉舒适</div>
+            <div class="product-price">批发价 ¥30-50</div>
+          </div>
+        </div>
+        <div class="product-card reveal" data-category="top" onclick="openModal(2)">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=400&h=300&fit=crop" alt="时尚衬衫" onerror="this.style.display='none';this.parentElement.innerHTML='<span>衬衫</span>'">
+          </div>
+          <div class="product-info">
+            <div class="product-name">时尚衬衫 - 简约大方</div>
+            <div class="product-price">批发价 ¥60-90</div>
+          </div>
+        </div>
+        <div class="product-card reveal" data-category="top" onclick="openModal(3)">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=400&h=300&fit=crop" alt="印花T恤" onerror="this.style.display='none';this.parentElement.innerHTML='<span>印花T恤</span>'">
+          </div>
+          <div class="product-info">
+            <div class="product-name">印花T恤 - 潮流图案</div>
+            <div class="product-price">批发价 ¥35-55</div>
+          </div>
+        </div>
+        <div class="product-card reveal" data-category="bottom" onclick="openModal(4)">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=400&h=300&fit=crop" alt="休闲裤" onerror="this.style.display='none';this.parentElement.innerHTML='<span>休闲裤</span>'">
+          </div>
+          <div class="product-info">
+            <div class="product-name">休闲裤 - 修身百搭</div>
+            <div class="product-price">批发价 ¥70-100</div>
+          </div>
+        </div>
+        <div class="product-card reveal" data-category="bottom" onclick="openModal(5)">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1542272454315-4c01d7abdf4a?w=400&h=300&fit=crop" alt="牛仔裤" onerror="this.style.display='none';this.parentElement.innerHTML='<span>牛仔裤</span>'">
+          </div>
+          <div class="product-info">
+            <div class="product-name">牛仔裤 - 经典款</div>
+            <div class="product-price">批发价 ¥80-120</div>
+          </div>
+        </div>
+        <div class="product-card reveal" data-category="outer" onclick="openModal(6)">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&h=300&fit=crop" alt="潮流外套" onerror="this.style.display='none';this.parentElement.innerHTML='<span>外套</span>'">
+          </div>
+          <div class="product-info">
+            <div class="product-name">潮流外套 - 时尚款</div>
+            <div class="product-price">批发价 ¥120-180</div>
+          </div>
+        </div>
+        <div class="product-card reveal" data-category="outer" onclick="openModal(7)">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=400&h=300&fit=crop" alt="夹克" onerror="this.style.display='none';this.parentElement.innerHTML='<span>夹克</span>'">
+          </div>
+          <div class="product-info">
+            <div class="product-name">夹克 - 轻薄款</div>
+            <div class="product-price">批发价 ¥100-150</div>
+          </div>
+        </div>
+        <div class="product-card reveal" data-category="top" onclick="openModal(8)">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1586363104862-3a5e2ab60d99?w=400&h=300&fit=crop" alt="Polo衫" onerror="this.style.display='none';this.parentElement.innerHTML='<span>Polo衫</span>'">
+          </div>
+          <div class="product-info">
+            <div class="product-name">Polo衫 - 商务休闲</div>
+            <div class="product-price">批发价 ¥50-75</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Modal -->
+  <div class="modal" id="productModal">
+    <button class="modal-close" onclick="closeModal()">×</button>
+    <div class="modal-content">
+      <div class="modal-image" id="modalImage">
+        <img src="" alt="" id="modalImg">
+      </div>
+      <div class="modal-body">
+        <h3 class="modal-title" id="modalTitle">产品名称</h3>
+        <div class="modal-price" id="modalPrice">批发价</div>
+        <p class="modal-desc" id="modalDesc">产品描述内容</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">万仕佳</div>
+        <ul class="footer-links">
+          <li><a href="index.html">首页</a></li>
+          <li><a href="about.html">关于我们</a></li>
+          <li><a href="products.html">产品展示</a></li>
+          <li><a href="contact.html">联系我们</a></li>
+        </ul>
+        <div class="footer-copyright">© 2026 万仕佳 All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

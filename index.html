@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>万仕佳 | 潮流男装批发</title>
+  <meta name="description" content="万仕佳 - 广州沙河益民市场潮流男装批发，款式新颖，品质保证">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo">万仕佳</a>
+      <ul class="nav-links">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="about.html">关于我们</a></li>
+        <li><a href="products.html">产品展示</a></li>
+        <li><a href="contact.html">联系我们</a></li>
+      </ul>
+      <div class="nav-toggle" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="index.html" onclick="toggleMenu()">首页</a></li>
+      <li><a href="about.html" onclick="toggleMenu()">关于我们</a></li>
+      <li><a href="products.html" onclick="toggleMenu()">产品展示</a></li>
+      <li><a href="contact.html" onclick="toggleMenu()">联系我们</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-banner">
+      <img src="images/hero-1.jpg" alt="万仕佳潮流男装">
+    </div>
+    <div class="hero-content">
+      <div class="hero-logo">WANS JIA</div>
+      <h1 class="hero-title">万仕佳</h1>
+      <p class="hero-subtitle">潮流男装 引领时尚</p>
+      <a href="products.html" class="hero-cta">探索系列</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-content reveal">
+          <h2>关于万仕佳</h2>
+          <p>万仕佳位于广州沙河益民市场，是一家专注于潮流男装的批发商。我们秉持"品质第一、款式新颖"的理念，为广大零售商提供高品质的潮流服饰。</p>
+          <p style="margin-top: 16px;">凭借多年的行业经验和完善的供应链，我们确保每一件产品都经过严格品控，让客户放心采购，轻松经营。</p>
+        </div>
+        <div class="about-image reveal">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=600&h=450&fit=crop" alt="万仕佳店铺" onerror="this.style.display='none';this.parentElement.innerHTML='<span>店铺展示区</span>'">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section class="section section-gray">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">精选产品</h2>
+        <p class="section-desc">多款热销潮流男装，批发价格实惠</p>
+      </div>
+      <div class="products-grid">
+        <div class="product-card reveal">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=300&fit=crop" alt="潮流T恤" onerror="this.style.display='none';this.parentElement.innerHTML='<span>T恤</span>'">
+          </div>
+          <div class="product-info">
+            <div class="product-name">潮流T恤</div>
+            <div class="product-price">批发价 ¥30-50</div>
+          </div>
+        </div>
+        <div class="product-card reveal">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=400&h=300&fit=crop" alt="时尚衬衫" onerror="this.style.display='none';this.parentElement.innerHTML='<span>衬衫</span>'">
+          </div>
+          <div class="product-info">
+            <div class="product-name">时尚衬衫</div>
+            <div class="product-price">批发价 ¥60-90</div>
+          </div>
+        </div>
+        <div class="product-card reveal">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=400&h=300&fit=crop" alt="休闲裤" onerror="this.style.display='none';this.parentElement.innerHTML='<span>休闲裤</span>'">
+          </div>
+          <div class="product-info">
+            <div class="product-name">休闲裤</div>
+            <div class="product-price">批发价 ¥70-100</div>
+          </div>
+        </div>
+        <div class="product-card reveal">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&h=300&fit=crop" alt="潮流外套" onerror="this.style.display='none';this.parentElement.innerHTML='<span>外套</span>'">
+          </div>
+          <div class="product-info">
+            <div class="product-name">潮流外套</div>
+            <div class="product-price">批发价 ¥120-180</div>
+          </div>
+        </div>
+      </div>
+      <div class="text-center" style="margin-top: 40px;">
+        <a href="products.html" class="hero-cta" style="opacity: 1; background: var(--color-accent); color: var(--color-text-inverse);">查看全部产品</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="features-grid">
+        <div class="feature-item reveal">
+          <div class="feature-icon">📦</div>
+          <div class="feature-title">海量库存</div>
+          <div class="feature-desc">万件现货随时发货</div>
+        </div>
+        <div class="feature-item reveal">
+          <div class="feature-icon">⚡</div>
+          <div class="feature-title">快速发货</div>
+          <div class="feature-desc">24小时内出库</div>
+        </div>
+        <div class="feature-item reveal">
+          <div class="feature-icon">🎯</div>
+          <div class="feature-title">品质保证</div>
+          <div class="feature-desc">严格品控放心采购</div>
+        </div>
+        <div class="feature-item reveal">
+          <div class="feature-icon">💰</div>
+          <div class="feature-title">价格优势</div>
+          <div class="feature-desc">厂家直供性价比高</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">万仕佳</div>
+        <ul class="footer-links">
+          <li><a href="index.html">首页</a></li>
+          <li><a href="about.html">关于我们</a></li>
+          <li><a href="products.html">产品展示</a></li>
+          <li><a href="contact.html">联系我们</a></li>
+        </ul>
+        <div class="footer-copyright">© 2026 万仕佳 All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

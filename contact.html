@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>联系我们 | 万仕佳</title>
+  <meta name="description" content="联系万仕佳潮流男装批发，广州沙河益民市场">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo">万仕佳</a>
+      <ul class="nav-links">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="about.html">关于我们</a></li>
+        <li><a href="products.html">产品展示</a></li>
+        <li><a href="contact.html">联系我们</a></li>
+      </ul>
+      <div class="nav-toggle" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="index.html" onclick="toggleMenu()">首页</a></li>
+      <li><a href="about.html" onclick="toggleMenu()">关于我们</a></li>
+      <li><a href="products.html" onclick="toggleMenu()">产品展示</a></li>
+      <li><a href="contact.html" onclick="toggleMenu()">联系我们</a></li>
+    </ul>
+  </div>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <h1 class="page-title reveal">联系我们</h1>
+      <p class="page-subtitle reveal">期待与您合作 · 共创商机</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Contact Info -->
+        <div class="contact-info reveal">
+          <h3>联系方式</h3>
+          <div class="contact-item">
+            <h4>店铺名称</h4>
+            <p>万仕佳</p>
+          </div>
+          <div class="contact-item">
+            <h4>店铺地址</h4>
+            <p>广州沙河益民市场</p>
+          </div>
+          <div class="contact-item">
+            <h4>联系电话</h4>
+            <p>请添加微信咨询</p>
+          </div>
+          <div class="contact-item">
+            <h4>微信二维码</h4>
+            <div class="wechat-qr">
+              <img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=wechat" alt="微信二维码" onerror="this.style.display='none';this.parentElement.innerHTML='<span>扫码添加微信</span>'">
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form reveal">
+          <h3>在线留言</h3>
+          <form id="contactForm" onsubmit="submitForm(event)">
+            <div class="form-group">
+              <label for="name">姓名</label>
+              <input type="text" id="name" name="name" required placeholder="请输入您的姓名">
+            </div>
+            <div class="form-group">
+              <label for="phone">联系电话</label>
+              <input type="tel" id="phone" name="phone" required placeholder="请输入您的联系电话">
+            </div>
+            <div class="form-group">
+              <label for="message">留言内容</label>
+              <textarea id="message" name="message" required placeholder="请输入您想咨询的内容"></textarea>
+            </div>
+            <button type="submit" class="form-submit">提交留言</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">万仕佳</div>
+        <ul class="footer-links">
+          <li><a href="index.html">首页</a></li>
+          <li><a href="about.html">关于我们</a></li>
+          <li><a href="products.html">产品展示</a></li>
+          <li><a href="contact.html">联系我们</a></li>
+        </ul>
+        <div class="footer-copyright">© 2026 万仕佳 All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
